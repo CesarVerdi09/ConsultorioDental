@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consultorio Dental Sonrisa Perfecta</title>
+
+<style>
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f4f8fb;
+}
+
+header{
+    background:#00a8cc;
+    color:white;
+    padding:15px;
+    position:sticky;
+    top:0;
+}
+
+.menu{
+    display:flex;
+    gap:15px;
+    list-style:none;
+    justify-content:center;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:50px;
+    text-align:center;
+}
+
+.hero{
+    background:#e0f7fa;
+}
+
+.btn{
+    background:#00a8cc;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.lista{
+    max-width:600px;
+    margin:20px auto;
+    text-align:left;
+}
+
+.item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:15px;
+    background:white;
+    padding:10px;
+    border-radius:8px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.item img{
+    width:40px;
+}
+
+form{
+    width:300px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input, button{
+    padding:10px;
+}
+
+button{
+    background:#00a8cc;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+#mensaje{
+    margin-top:15px;
+    font-weight:bold;
+}
+
+footer{
+    background:#00a8cc;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🦷 Sonrisa Perfecta</h1>
+<nav>
+<ul class="menu">
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#servicios">Servicios</a></li>
+<li><a href="#tratamientos">Tratamientos</a></li>
+<li><a href="#productos">Productos</a></li>
+<li><a href="#nosotros">Nosotros</a></li>
+<li><a href="#citas">Citas</a></li>
+</ul>
+</nav>
+</header>
+
+<section id="inicio" class="hero">
+<h2>Tu sonrisa es nuestra prioridad</h2>
+<p>Atención dental profesional en Mérida</p>
+<a href="#citas" class="btn">Agendar cita</a>
+<br><br>
+<img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5" width="300">
+</section>
+
+<section id="servicios">
+<h2>Servicios</h2>
+<div class="lista">
+<div class="item"><img src="https://img.icons8.com/color/48/tooth.png"><span>Limpieza dental</span></div>
+<div class="item"><img src="https://img.icons8.com/color/48/tooth.png"><span>Blanqueamiento</span></div>
+<div class="item"><img src="https://img.icons8.com/color/48/tooth.png"><span>Ortodoncia</span></div>
+<div class="item"><img src="https://img.icons8.com/color/48/tooth.png"><span>Extracciones</span></div>
+</div>
+</section>
+
+<section id="tratamientos">
+<h2>Tratamientos</h2>
+<div class="lista">
+<div class="item"><img src="https://img.icons8.com/color/48/dental-braces.png"><span>Implantes dentales</span></div>
+<div class="item"><img src="https://img.icons8.com/color/48/tooth.png"><span>Carillas estéticas</span></div>
+<div class="item"><img src="https://img.icons8.com/color/48/dentist.png"><span>Endodoncia</span></div>
+</div>
+</section>
+
+<section id="productos">
+<h2>Productos</h2>
+<div class="lista">
+<div class="item"><img src="https://img.icons8.com/color/48/toothbrush.png"><span>Cepillos dentales</span></div>
+<div class="item"><img src="https://img.icons8.com/color/48/toothpaste.png"><span>Pasta dental profesional</span></div>
+<div class="item"><img src="https://img.icons8.com/color/48/mouthwash.png"><span>Enjuagues bucales</span></div>
+</div>
+</section>
+
+<section id="nosotros">
+<h2>Sobre Nosotros</h2>
+<p>Somos un consultorio dental con atención profesional, tecnología moderna y trato humano.</p>
+</section>
+
+<section id="citas">
+<h2>Agendar Cita</h2>
+
+<form action="https://script.google.com/macros/s/AKfycbzFC-9XsslWm35XrXh_UQrzyt3ixVnSTR1yaILS4JYbcys7YZ1OG6agMkPK8d-UVp6P/exec" method="POST" target="oculto">
+
+<input type="text" name="apellidos" placeholder="Apellidos" required>
+<input type="text" name="nombres" placeholder="Nombres" required>
+<input type="text" name="telefono" placeholder="Teléfono" required>
+<input type="email" name="correo" placeholder="Correo" required>
+<input type="number" name="edad" placeholder="Edad" required>
+<input type="text" name="genero" placeholder="Género" required>
+
+<button type="submit" onclick="enviarFormulario()">Agendar</button>
+
+</form>
+
+<iframe name="oculto" style="display:none;"></iframe>
+
+<p id="mensaje"></p>
+
+</section>
+
+<footer>
+<p>© 2026 Consultorio Dental Sonrisa Perfecta</p>
+</footer>
+
+<script>
+function enviarFormulario(){
+    document.getElementById("mensaje").innerHTML = "Cita agendada correctamente ✔️";
+}
+</script>
+
+</body>
+</html>
